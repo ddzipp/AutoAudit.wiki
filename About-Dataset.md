@@ -4,7 +4,7 @@
 
 ## 数据集格式
 
-由于我们使用的是[[Alpaca-Lora](https://github.com/tloen/alpaca-lora)](https://github.com/tloen/alpaca-lora)作为Base Model，并收集网络安全相关的知识形成对应语料进行训练，因此本数据集符合Alpaca-Lora规定的数据集格式；
+由于我们使用的是[[Alpaca-Lora](https://github.com/tloen/alpaca-lora)](https://github.com/tloen/alpaca-lora) 作为Base Model，并收集网络安全相关的知识形成对应语料进行训练，因此本数据集符合Alpaca-Lora规定的数据集格式；
 
 下面将展示一个最为简单的实例：
 
