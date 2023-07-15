@@ -1,5 +1,5 @@
 ## 2023/7/15
-Two models are uploaded to huggingface with the following links:
+当前两个模型权重均已经发布到Huggging Face上可供下载：
 - https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt2
 - https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt1
 
