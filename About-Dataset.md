@@ -4,12 +4,6 @@
 
 通过利用本数据集，用户可以训练出能够在网络安全领域生成上下文准确的响应的先进语言模型。
 
-## 更新
-
-- :couch_and_lamp: 2023/06/29：上传了批量处理SQL注入的脚本，使用了Openai API完成自动化任务。
-- 📣 2023/06/28：上传了有关SQL注入问答的QA泛化数据集
-- 🛠️ 2023/06/27：开放 [[Discussions 讨论区](https://github.com/ddzipp/AutoAudit_LLM_Dataset/discussions)](https://github.com/ddzipp/AutoAudit_LLM_Dataset/discussions)，欢迎朋友们交流探讨、提出意见、分享观点！
-
 ## 数据集格式
 
 由于我们使用的是[[Alpaca-Lora](https://github.com/tloen/alpaca-lora)](https://github.com/tloen/alpaca-lora)作为Base Model，并收集网络安全相关的知识形成对应语料进行训练，因此本数据集符合Alpaca-Lora规定的数据集格式；
@@ -60,7 +54,6 @@
 7. **免责声明：** 本仓库及其维护者不对因使用数据集导致的任何损失、安全事件或法律纠纷承担责任。
 
 使用本数据集即表示您已阅读、理解并同意上述注意事项和免责声明。
-
 
 ## 参考链接
 
