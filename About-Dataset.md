@@ -26,7 +26,7 @@
 4. **缺失值处理：** 如果数据集中存在缺失值，请明确指定缺失值的表示方式，并在数据结构描述中说明处理缺失值的方法或约定。
 
 ## 数据集组成
-![dataset co]()
+![dataset composition](images/dataset composition.png)
 
 
 
