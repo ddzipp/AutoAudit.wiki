@@ -1,13 +1,9 @@
-本数据集旨在为网络安全领域的研究人员、开发者和从业者提供一个标准化且多样化的语言样本和提示集合。该数据集涵盖了与网络安全相关的各种主题，包括漏洞评估、渗透测试、安全编码实践、入侵检测、网络协议、威胁分析等等。
-
-通过利用本数据集，用户可以训练出能够在网络安全领域生成上下文准确的响应的先进语言模型。
+## 介绍
+我们构建了一个数据集，旨在为网络安全领域的研究人员、开发者和从业者提供一个标准化且多样化的语言样本和提示集合。我们的数据集力求涵盖与网络安全相关的各种主题，包括漏洞评估、渗透测试、安全编码实践、入侵检测、网络协议、威胁分析等等。目前我们的数据集可作为 alpaca 类（如 alpaca-lora ）大语言模型的训练数据集。
 
 ## 数据集格式
-
-由于我们使用的是[[Alpaca-Lora](https://github.com/tloen/alpaca-lora)]作为Base Model，并收集网络安全相关的知识形成对应语料进行训练，因此本数据集符合Alpaca-Lora规定的数据集格式；
-
-下面将展示一个最为简单的实例：
-
+目前，我们的数据集可以分为两个组成部分：
+- Specific Domain dataset：针对特定领域的数据集，其中每条样本具有与下面样例相同的格式，该数据集的特点是对于每条样本的 output 都有严格的格式规范，即 output 中必须包含四个字段：Analysis、Lable、Risk 以及 Solution，其中 Label 字段的理想内容应为 low、high、medium 等用于表示风险等级的标签：
 ```json
 {
 	"instruction": "Does this statement have any potential XSS security risks?",
@@ -15,17 +11,19 @@
 	"output": "1. analysis: The provided XSS statement attempts to inject a script into the HTML page using the <noscript> tag. It sets the 'id' attribute to 'x', the 'tabindex' attribute to '1', and triggers the 'onfocusin' event to execute the 'alert(1)' JavaScript code. This code will display an alert dialog with the value '1'. \n2. risk: The risk associated with this statement is that it allows an attacker to inject arbitrary JavaScript code into the page and potentially manipulate its behavior or steal sensitive information from users. \n3. solution: To mitigate the XSS vulnerability, input validation and output encoding should be implemented. Any user input or untrusted data should be properly sanitized and validated before being rendered in HTML. Additionally, output encoding should be used when displaying dynamic content to ensure that any special characters are properly encoded and cannot be interpreted as code by the browser."
 }
 ```
+- QA dataset：针对各种不同网络安全问题的泛化回答。
 
 ## 上传数据集规范
 
-为了保持一致性和使用的便利性，我们请求贡献者在向数据集仓库上传文件时遵循以下规范：
-
+为了保持一致性和使用的便利性，贡献者在向数据集仓库上传文件时遵循以下规范：
 1. **文件格式：** 请以常用格式（如纯文本TXT、CSV或JSON）上传数据集以及Prompt文件，具体格式取决于数据集的结构和要求。（由于使用Alpaca模型，我们的数据集将以指定的JSON格式呈现）
 2. **命名规范：** 在命名文件时，请使用描述性和有意义的名称，以反映数据集的内容和目的。避免使用泛泛的或模糊的名称，以确保清晰易辨认。具体的文件结构将会在后续说明中给出。
 3. **文件编码：** 确保所有文件使用统一的字符编码，例如 UTF-8，以确保跨平台的兼容性和文本数据的正确解析。
 4. **缺失值处理：** 如果数据集中存在缺失值，请明确指定缺失值的表示方式，并在数据结构描述中说明处理缺失值的方法或约定。
 
 ## 数据集组成
+截止至 2023-7-15，我们的数据集组成如下。我们将继续对数据集的组成、格式继续调整与优化。
+
 ![dataset composition](https://github.com/ddzipp/AutoAudit/blob/main/images/dataset%20composition.png)
 
 
