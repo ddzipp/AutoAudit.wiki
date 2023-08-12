@@ -11,7 +11,15 @@
 	"output": "1. analysis: The provided XSS statement attempts to inject a script into the HTML page using the <noscript> tag. It sets the 'id' attribute to 'x', the 'tabindex' attribute to '1', and triggers the 'onfocusin' event to execute the 'alert(1)' JavaScript code. This code will display an alert dialog with the value '1'. \n2. risk: The risk associated with this statement is that it allows an attacker to inject arbitrary JavaScript code into the page and potentially manipulate its behavior or steal sensitive information from users. \n3. solution: To mitigate the XSS vulnerability, input validation and output encoding should be implemented. Any user input or untrusted data should be properly sanitized and validated before being rendered in HTML. Additionally, output encoding should be used when displaying dynamic content to ensure that any special characters are properly encoded and cannot be interpreted as code by the browser."
 }
 ```
-- QA dataset：针对各种不同网络安全问题的泛化回答。
+- QA dataset：针对各种不同网络安全问题的泛化回答。目前收录了部分有关安全协议，密码学原理，网络安全的内容，示例如下：
+```json
+ {
+        "instruction": "What is the purpose of the COMP128 algorithm in GSM network security?",
+        "input": "",
+        "output": "COMP128 algorithm is used for network authentication and session key generation in GSM. It implements the A3 and A8 functions defined in the GSM standard. A3 is used to authenticate mobile stations to the network, while A8 is used to generate session keys. A5 algorithm uses the session key to encrypt data transmitted between the mobile device and the BTS."
+}
+```
+
 
 ## 上传数据集规范
 
