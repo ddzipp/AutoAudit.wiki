@@ -13,7 +13,7 @@
 ```
 - QA dataset：针对各种不同网络安全问题的泛化回答。目前收录了部分有关安全协议，密码学原理，网络安全的内容，示例如下：
 ```json
- {
+{
         "instruction": "What is the purpose of the COMP128 algorithm in GSM network security?",
         "input": "",
         "output": "COMP128 algorithm is used for network authentication and session key generation in GSM. It implements the A3 and A8 functions defined in the GSM standard. A3 is used to authenticate mobile stations to the network, while A8 is used to generate session keys. A5 algorithm uses the session key to encrypt data transmitted between the mobile device and the BTS."
