@@ -1,6 +1,6 @@
 ## 2023/7/15
-当前两个模型权重均已经发布到Huggging Face上可供下载：
-- https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt2
-- https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt1
+两个模型已经上传至Hugging Face，具体链接如下：
 
-One can find it convenient to reproduce the models using the finetune.py in alpaca-lora (https://github.com/tloen/alpaca-lora.git) with parameters mentioned on huggingface, and the dataset datasets/Intergated dataset/data20230703.json.
+[AutoAudit模型1](https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt1)
+[AutoAudit模型2](https://huggingface.co/lilBuffaloEric/autoaudit_20230714_attempt2)
+要复现这些模型，您可以使用位于 https://github.com/tloen/alpaca-lora.git 的 finetune.py 脚本。请确保使用在 Hugging Face 模型页面中指定的参数。对于微调过程，应当使用训练数据集 datasets/Integrated dataset/data20230703.json。
